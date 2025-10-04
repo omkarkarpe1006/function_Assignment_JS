@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuction Assignment</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="contener">
+        <h1>Function Assignment</h1>
+        <!-- //adition of two number -->
+        <div class="box">
+            <h1>Addition</h1>
+            <input type="number" id="num1" class="input" placeholder="Enter the first Number" autocomplete="off">
+            <input type="number" id="num2" class="input" placeholder="Enter the Second Number" autocomplete="off">
+           <div class="btn-op"> <button id="btnAdd" class="btn">Addition</button>
+        <button id="perimeterOFReactangle" class="btn" onclick="document.getElementById('addResult').innerText=PerimeterOfReactangle(num1.value,num2.value)">Perimeter</button>
+        </div>
+            <h2>Result</h2>
+            <div class="output" id="addResult"></div>
+        </div>
+
+        <!-- the number opretion Square,even odd ,factorial of the number  area of the circal-->
+        <div class="box">
+            <h1>Number Opretions</h1>
+            <input type="number" placeholder="Enter the number" id="num"  class="input" autocomplete="off">
+           <div class="btn-op">
+             <button id="btnOddEven" class="btn">Even Odd</button>
+             <button id="btnsq" class="btn">Square</button>
+             <button id="factorial" class="btn" onclick="document.getElementById('checkEvenOdd').innerText=factorial(num.value)">factorial</button>
+             <button id="prime" class="btn" onclick="document.getElementById('checkEvenOdd').innerText=((isPrime(num.value))?'Prime':'NotPrime')">Prime</button>
+             <button id="Fibonacci-sequence" class="btn" onclick="document.getElementById('checkEvenOdd').innerText=fibon_sequ(num.value)">Fibonacci sequence</button>
+             <button id="Circle-area" class="btn" onclick="document.getElementById('checkEvenOdd').innerText=areaOfCircle(num.value)">CircleArea</button>
+           </div>
+           <h2>Result</h2>
+            <div class="output" id="checkEvenOdd"></div>
+        </div>
+
+
+        <!-- the convertion of the string uppercase, reverse  -->
+         <div class="box">
+            <h1>String Opretions</h1>
+            <input type="text"placeholder="Enter the String " id="str"  class="input" autocomplete="off">
+          <div class="btn-op">  <button id="btnconvertuppercase" class="btn">Upper Case</button>
+            <button id="btnrevers" class="btn" onclick="document.getElementById('convertUppercase').innerText=reverseStr(str.value)">Reverce</button>
+            <button id="palindrome" class="btn" onclick="document.getElementById('convertUppercase').innerText=palindromOrNot(str.value)?'palindrome':'Not palindrome'">palindrome
+            </button>
+            <button id="vowels" class="btn" onclick="document.getElementById('convertUppercase').innerText=countVowels(str.value)">vowels</button>
+        </div>
+         <h2>Result</h2>
+            <div class="output" id="convertUppercase"></div>
+        </div>
+
+        <!-- Array Opretion -->
+         <div class="box">
+            <h1>Array Opretion</h1>
+            <input type="text" placeholder="Enter the Array :Ex 10,20,30" class="input" autocomplete="off" id="n">
+            <div class="btn-op"><button id="Max" class="btn" onclick="document.getElementById('ArrayOpretion').innerText=findMax(n.value)">Max</button>
+            <button class="btn" id="sum" onclick="document.getElementById('ArrayOpretion').innerText=sumOfArrayElement(n.value)">Sum</button>
+            <button id="remove_duplicates" class="btn" onclick="document.getElementById('ArrayOpretion').innerText=removeDuplicate(n.value)">Remove Duplicates</button>
+            <button class="btn" id="sort" onclick="document.getElementById('ArrayOpretion').innerText=sortArray(n.value)">Sort</button>
+        </div>
+            <h2>Result</h2>
+            <div class="output" id="ArrayOpretion"></div>
+         </div>
+
+         <div class="box">
+            <h1>Marge two Array & anagrams String</h1>
+            <input type="text" id="str1" class="input" placeholder="Enter the String Or Array" autocomplete="off">
+            <input type="text" id="str2" class="input" placeholder="Enter the String Or Array" autocomplete="off">
+            <div class="btn-op">
+                <button class="btn" id="marge" onclick="document.getElementById('ArrayString').innerText=margeArray(str1.value,str2.value)">Marge</button>
+                <anagram class="btn" id="anagrams" onclick="document.getElementById('ArrayString').innerText=checkAngaram(str1.value,str2.value)?'Anagram':'Not Anagram'">Anagram</button>
+            </div>
+            <h2>Result</h2>
+            <div class="output" id="ArrayString"></div>
+         </div>
+
+         <div class="box">
+            <h1>calculate the simple interest</h1>
+            <input type="text" placeholder="Enter the Principle Amount" class="input" id="p" autocomplete="off">
+             <input type="text" placeholder="Enter the Rate of Intrest" class="input" id="r" autocomplete="off">
+             <input type="text" placeholder="Enter time in year" class="input" id="t" autocomplete="off">
+             <div class="btn-op">
+                <button class="btn" id="Intrest" onclick="document.getElementById('SI').innerText=CalSI(p.value,r.value,t.value)">calculate</button>
+             </div>
+             <div class="output" id="SI"></div>
+         </div>
+
+    </div>
+    <script src="./js/app.js"></script>
+    <audio id="clickSound" src="./audio/computer-mouse-click-352734.mp3" preload="auto"></audio>
+
+</body>
+</html>

@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: white;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.contener{
+    margin: auto;
+    width: 100%;
+    min-height: 100vh;
+     background-color: #A7C1A8;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 20px;
+}
+h1{
+    width: 100%;
+    text-align: center;
+    border-bottom: 2px solid #A7C1A8;
+}
+.box{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+   background-color: #819A91;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.output{
+   color:black;
+   font-size: 2em;
+   height: 100px;
+   border-radius: 4px;
+   width: 50%;
+   background-color: white;
+   margin-bottom: 50px;
+   text-align: center;
+   line-height: 90px;
+   -webkit-border-radius: 4px;
+   -moz-border-radius: 4px;
+   -ms-border-radius: 4px;
+   -o-border-radius: 4px;
+}
+
+.btn-op {
+  display: flex;
+  flex-wrap: wrap;   /* allow wrapping */
+  gap: 10px;         /* space between buttons */
+  justify-content: center;
+}
+
+.btn-op .btn {
+    flex: 1 1 45%;
+   min-width: 100px;
+    padding: 10px;
+    text-align: center;
+    background-color:#0077cc;
+    color: white;
+    border: none;
+    border-radius:10px ;
+    -webkit-border-radius:10px ;
+    -moz-border-radius:10px ;
+    -ms-border-radius:10px ;
+    -o-border-radius:10px ;
+     font-size: 1.5em;
+}
+.input{
+    width: 70%;
+    height: 50px;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    text-align: center;
+    font-size: 1.4em;
+}
+
+@media only screen and (max-width:800px){
+    .box{
+        width: 80%;
+    }
+    .input{
+        font-size: 0.9em;
+    }
+    .output{
+        width: 80%;
+    }
+   .btn-op .btn {
+    flex: 1 1 100%;  /* stack buttons vertically */
+  }
+}
